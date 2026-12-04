@@ -22,7 +22,7 @@ This program is written in [my Jou programming language](https://github.com/Akul
 
 ## Setup
 
-1. Install Jou version 2026-11-26-1300 using [Jou's instructions](https://github.com/Akuli/jou/blob/2026-11-26-1300/README.md#setup).
+1. Install Jou version 2026-12-03-0300 using [Jou's instructions](https://github.com/Akuli/jou/blob/2026-12-03-0300/README.md#setup).
     Newer versions of Jou may also work.
 2. Install libraries: (please create a GitHub issue if you need help with this and you don't have `apt`)
     ```
